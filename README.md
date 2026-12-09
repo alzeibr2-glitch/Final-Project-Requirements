@@ -448,4 +448,4 @@ This project was developed as part of the Computer Vision learning
 journey at SDAIA Academy, demonstrating practical applications of deep
 learning in image classification.
 
-GitHub Repository: SDAIA Academy
+SDAIA Academy GitHub Repository: : https://github.com/SDAIAAcademy
